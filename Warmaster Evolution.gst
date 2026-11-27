@@ -1,12 +1,12 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<gameSystem xmlns="http://www.battlescribe.net/schema/gameSystemSchema" id="5acada48-d167-49ed-b5f2-8b85f5a920f2" name="Warmaster Évolution" revision="1" battleScribeVersion="2.03">
+<gameSystem xmlns="http://www.battlescribe.net/schema/gameSystemSchema" id="5acada48-d167-49ed-b5f2-8b85f5a920f2" name="Warmaster Évolution" revision="2" battleScribeVersion="2.03">
   <publications>
     <publication id="79c39602-8c78-4b2c-a7b1-f14168162085" name="Warmaster Évolution – Livre des règles V4.1.3" shortName="Règles V4.1.3"/>
     <publication id="83d5af1f-50bb-4515-97af-dadad91ab769" name="Warmaster Évolution – Armées V1.03" shortName="Armées V1.03"/>
   </publications>
   <costTypes>
     <costType id="39ebea5a-f276-488c-bd59-ab4deb322383" name="pts" defaultCostLimit="-1.0" hidden="false"/>
-  <costType id="f4d4a8fe-2486-4ae4-a6fd-fcb159b7ec96" name="BP" defaultCostLimit="-1.0" hidden="false"/></costTypes>
+  <costType id="f4d4a8fe-2486-4ae4-a6fd-fcb159b7ec96" name="BP" defaultCostLimit="-1.0" hidden="false"/><costType id="f9951ec6-9ff9-428e-8638-59ed86b44276" name="Unités comptabilisées pour le BP" defaultCostLimit="-1.0" hidden="true"/></costTypes>
   <profileTypes>
     <profileType id="d8687aaa-a205-4357-ac83-5ea33ad2a40b" name="Troupe">
       <characteristicTypes>

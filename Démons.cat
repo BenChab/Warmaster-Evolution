@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="e66ca934-baa2-4c59-b2ac-c77f947d5c34" name="Démons" revision="3" battleScribeVersion="2.03" gameSystemId="5acada48-d167-49ed-b5f2-8b85f5a920f2" gameSystemRevision="1" library="false" type="catalogue">
+<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="e66ca934-baa2-4c59-b2ac-c77f947d5c34" name="Démons" revision="4" battleScribeVersion="2.03" gameSystemId="5acada48-d167-49ed-b5f2-8b85f5a920f2" gameSystemRevision="2" library="false" type="catalogue">
   <selectionEntries>
     <selectionEntry id="928d0857-69b7-46a7-b46e-908afecc9296" name="Règles de faction" hidden="false" collective="false" type="upgrade" import="true">
       <constraints>
@@ -19,7 +19,7 @@ Source : Armées V1.03, p. 20–21</description>
 Source : Armées V1.03, p. 20–21</description>
         </rule>
       </rules>
-    </selectionEntry>
+    <costs><cost name="BP" typeId="f4d4a8fe-2486-4ae4-a6fd-fcb159b7ec96" value="0"/></costs><modifiers><modifier type="increment" field="f4d4a8fe-2486-4ae4-a6fd-fcb159b7ec96" value="1"><repeats><repeat field="f9951ec6-9ff9-428e-8638-59ed86b44276" scope="force" value="2" repeats="1" roundUp="true" childId="any" shared="true" includeChildSelections="true" includeChildForces="false" percentValue="false"/></repeats></modifier></modifiers></selectionEntry>
     <selectionEntry id="2dbfc80b-3a88-4b73-a015-c5dad3becdea" name="Hordes Démoniaques" hidden="false" collective="false" import="true" type="unit">
       <profiles>
         <profile id="143eb730-a6a4-4b54-a210-cf8265194d9a" name="Hordes Démoniaques" typeId="d8687aaa-a205-4357-ac83-5ea33ad2a40b" typeName="Troupe" hidden="false">
@@ -38,7 +38,7 @@ Source : Armées V1.03, p. 20–21</description>
       </categoryLinks>
       <costs>
         <cost name="pts" typeId="39ebea5a-f276-488c-bd59-ab4deb322383" value="75"/>
-        <cost name="BP" typeId="f4d4a8fe-2486-4ae4-a6fd-fcb159b7ec96" value="0.5"/>
+        <cost name="Unités comptabilisées pour le BP" typeId="f9951ec6-9ff9-428e-8638-59ed86b44276" value="1"/>
       </costs>
       <modifiers>
         <modifier type="set" field="sortIndex" value="2"/>
@@ -124,7 +124,7 @@ Source : Armées V1.03, p. 20–21</description>
       </categoryLinks>
       <costs>
         <cost name="pts" typeId="39ebea5a-f276-488c-bd59-ab4deb322383" value="40"/>
-        <cost name="BP" typeId="f4d4a8fe-2486-4ae4-a6fd-fcb159b7ec96" value="0.5"/>
+        <cost name="Unités comptabilisées pour le BP" typeId="f9951ec6-9ff9-428e-8638-59ed86b44276" value="1"/>
       </costs>
       <modifiers>
         <modifier type="set" field="sortIndex" value="3"/>
@@ -168,7 +168,7 @@ Source : Armées V1.03, p. 20–21</description>
       </categoryLinks>
       <costs>
         <cost name="pts" typeId="39ebea5a-f276-488c-bd59-ab4deb322383" value="110"/>
-        <cost name="BP" typeId="f4d4a8fe-2486-4ae4-a6fd-fcb159b7ec96" value="0.5"/>
+        <cost name="Unités comptabilisées pour le BP" typeId="f9951ec6-9ff9-428e-8638-59ed86b44276" value="1"/>
       </costs>
       <modifiers>
         <modifier type="set" field="sortIndex" value="4"/>
@@ -254,7 +254,7 @@ Source : Armées V1.03, p. 20–21</description>
       </categoryLinks>
       <costs>
         <cost name="pts" typeId="39ebea5a-f276-488c-bd59-ab4deb322383" value="90"/>
-        <cost name="BP" typeId="f4d4a8fe-2486-4ae4-a6fd-fcb159b7ec96" value="0.5"/>
+        <cost name="Unités comptabilisées pour le BP" typeId="f9951ec6-9ff9-428e-8638-59ed86b44276" value="1"/>
       </costs>
       <modifiers>
         <modifier type="set" field="sortIndex" value="5"/>
@@ -340,7 +340,7 @@ Source : Armées V1.03, p. 20–21</description>
       </categoryLinks>
       <costs>
         <cost name="pts" typeId="39ebea5a-f276-488c-bd59-ab4deb322383" value="95"/>
-        <cost name="BP" typeId="f4d4a8fe-2486-4ae4-a6fd-fcb159b7ec96" value="0.5"/>
+        <cost name="Unités comptabilisées pour le BP" typeId="f9951ec6-9ff9-428e-8638-59ed86b44276" value="1"/>
       </costs>
       <modifiers>
         <modifier type="set" field="sortIndex" value="6"/>
@@ -426,7 +426,7 @@ Source : Armées V1.03, p. 20–21</description>
       </categoryLinks>
       <costs>
         <cost name="pts" typeId="39ebea5a-f276-488c-bd59-ab4deb322383" value="200"/>
-        <cost name="BP" typeId="f4d4a8fe-2486-4ae4-a6fd-fcb159b7ec96" value="0.5"/>
+        <cost name="Unités comptabilisées pour le BP" typeId="f9951ec6-9ff9-428e-8638-59ed86b44276" value="1"/>
       </costs>
       <modifiers>
         <modifier type="set" field="sortIndex" value="7"/>
@@ -458,7 +458,7 @@ Source : Armées V1.03, p. 20–21</description>
       </categoryLinks>
       <costs>
         <cost name="pts" typeId="39ebea5a-f276-488c-bd59-ab4deb322383" value="80"/>
-        <cost name="BP" typeId="f4d4a8fe-2486-4ae4-a6fd-fcb159b7ec96" value="0.5"/>
+        <cost name="Unités comptabilisées pour le BP" typeId="f9951ec6-9ff9-428e-8638-59ed86b44276" value="1"/>
       </costs>
       <modifiers>
         <modifier type="set" field="sortIndex" value="8"/>
@@ -496,7 +496,7 @@ Source : Armées V1.03, p. 20–21</description>
       </categoryLinks>
       <costs>
         <cost name="pts" typeId="39ebea5a-f276-488c-bd59-ab4deb322383" value="150"/>
-        <cost name="BP" typeId="f4d4a8fe-2486-4ae4-a6fd-fcb159b7ec96" value="0.5"/>
+        <cost name="Unités comptabilisées pour le BP" typeId="f9951ec6-9ff9-428e-8638-59ed86b44276" value="1"/>
       </costs>
       <modifiers>
         <modifier type="set" field="sortIndex" value="9"/>
