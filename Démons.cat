@@ -1,0 +1,965 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="e66ca934-baa2-4c59-b2ac-c77f947d5c34" name="Démons" revision="3" battleScribeVersion="2.03" gameSystemId="5acada48-d167-49ed-b5f2-8b85f5a920f2" gameSystemRevision="1" library="false" type="catalogue">
+  <selectionEntries>
+    <selectionEntry id="928d0857-69b7-46a7-b46e-908afecc9296" name="Règles de faction" hidden="false" collective="false" type="upgrade" import="true">
+      <constraints>
+        <constraint id="3c52152b-b0f0-4747-b31c-f72dd5edb8d8" type="min" value="1" field="selections" scope="force" shared="false" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
+        <constraint id="59d924ef-82c1-45af-8355-fc4a1b5f8384" type="max" value="1" field="selections" scope="force" shared="false" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
+      </constraints>
+      <categoryLinks>
+        <categoryLink id="15855692-e6bd-444a-87c0-efe74de90bba" name="Configuration de l’armée" targetId="9c9ece05-4ca9-46b4-a915-36d6e044c583" primary="true" hidden="false"/>
+      </categoryLinks>
+      <rules>
+        <rule id="e7aaf114-c491-4e1e-bf75-4e27b5a7867a" name="Ignorent la Terreur" hidden="false">
+          <description>Toutes les unités ignorent le malus de -1 attaque dû à la Terreur.
+Source : Armées V1.03, p. 20–21</description>
+        </rule>
+        <rule id="7c6643d2-7a74-4fae-8965-533ac5b138c5" name="Instabilité Démoniaque" hidden="false">
+          <description>Au début de la phase d’ordres, avant l’initiative, chaque unité démoniaque ayant perdu au moins un socle sur trois lance 1D6 (-1 si deux socles perdus). 0–1 : unité et personnage rejoint détruits ; 2–3 : confusion ; 4–5 : aucun effet, dissipe une confusion existante ; 6 : récupère un socle perdu.
+Source : Armées V1.03, p. 20–21</description>
+        </rule>
+      </rules>
+    </selectionEntry>
+    <selectionEntry id="2dbfc80b-3a88-4b73-a015-c5dad3becdea" name="Hordes Démoniaques" hidden="false" collective="false" import="true" type="unit">
+      <profiles>
+        <profile id="143eb730-a6a4-4b54-a210-cf8265194d9a" name="Hordes Démoniaques" typeId="d8687aaa-a205-4357-ac83-5ea33ad2a40b" typeName="Troupe" hidden="false">
+          <characteristics>
+            <characteristic name="Type" typeId="e30afdee-9093-47e6-ad32-acdc5becbf2b">Infanterie</characteristic>
+            <characteristic name="Attaques" typeId="42e80a7a-5921-484d-8dc9-b56a14a8bd2e">4</characteristic>
+            <characteristic name="Tir" typeId="6e519b1d-94a3-4581-aa5f-261c2123abcc">-</characteristic>
+            <characteristic name="Points de vie" typeId="084cbf61-a6cf-4a82-972b-bd2eb1eb1450">3</characteristic>
+            <characteristic name="Sauvegarde" typeId="a5c0a51e-dcd1-4f01-bfcf-6d9b4f3f3865">5+</characteristic>
+            <characteristic name="Taille" typeId="04e18cc5-d2ec-47f4-9345-b15d905d1fd6">3</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="861acde7-db4f-41ca-b8ff-eb7a0c6e6618" name="Troupes" targetId="90a0760e-ce0e-4b4a-980e-75daf8d5f290" primary="true" hidden="false"/>
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="39ebea5a-f276-488c-bd59-ab4deb322383" value="75"/>
+        <cost name="BP" typeId="f4d4a8fe-2486-4ae4-a6fd-fcb159b7ec96" value="0.5"/>
+      </costs>
+      <modifiers>
+        <modifier type="set" field="sortIndex" value="2"/>
+        <modifier type="increment" field="9e4a49e0-2722-4035-b72f-38aa3fec18d4" value="2">
+          <repeats>
+            <repeat field="limit::39ebea5a-f276-488c-bd59-ab4deb322383" scope="roster" value="1000" repeats="1" roundUp="false" childId="any" shared="true" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
+          </repeats>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint id="9e4a49e0-2722-4035-b72f-38aa3fec18d4" type="min" value="0" field="selections" scope="roster" shared="true" includeChildSelections="true" includeChildForces="true" percentValue="false"/>
+      </constraints>
+      <selectionEntryGroups>
+        <selectionEntryGroup id="de3141c1-747a-41ba-acaa-bda486630b11" name="Objets magiques" hidden="false" collective="false">
+          <constraints>
+            <constraint id="9ea6e03c-a071-4f38-96eb-76ed540288ec" type="max" value="1" field="selections" scope="parent" shared="false" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
+          </constraints>
+          <entryLinks>
+            <entryLink id="5cc943a2-770e-428a-aa90-3843d2bf4cb0" name="Bannière de Bataille" hidden="false" collective="false" type="selectionEntry" targetId="ddb25072-d4a4-4a4a-a200-0f5cbbf34540" import="true">
+              <modifiers>
+                <modifier type="set" field="sortIndex" value="1"/>
+              </modifiers>
+            </entryLink>
+            <entryLink id="6ab2f51f-1997-4b4b-b406-a27a0b9581ac" name="Bannière de Protection" hidden="false" collective="false" type="selectionEntry" targetId="7dc57a6c-8a80-45a0-b4e4-457eaace74ff" import="true">
+              <modifiers>
+                <modifier type="set" field="sortIndex" value="2"/>
+              </modifiers>
+            </entryLink>
+            <entryLink id="244ef11b-7b07-4f11-af96-9cc351802100" name="Bannière de Robustesse" hidden="false" collective="false" type="selectionEntry" targetId="378e5566-fa46-4cc8-95b1-9ab30559f29f" import="true">
+              <modifiers>
+                <modifier type="set" field="sortIndex" value="3"/>
+              </modifiers>
+            </entryLink>
+            <entryLink id="832761f6-2110-41f1-8f06-97e1b2328bc9" name="Bannière de Ténacité" hidden="false" collective="false" type="selectionEntry" targetId="c2e44333-980e-42ea-a256-2ee4b5ed9e50" import="true">
+              <modifiers>
+                <modifier type="set" field="sortIndex" value="4"/>
+              </modifiers>
+            </entryLink>
+            <entryLink id="5177f68a-ca5d-4146-a390-395147083509" name="Bannière de Chance" hidden="false" collective="false" type="selectionEntry" targetId="0874da22-ac24-4478-bda9-a8fe32437720" import="true">
+              <modifiers>
+                <modifier type="set" field="sortIndex" value="5"/>
+              </modifiers>
+            </entryLink>
+            <entryLink id="f624ef14-1c4c-4908-8170-e241115eadba" name="Épée de Destruction" hidden="false" collective="false" type="selectionEntry" targetId="4d28187b-25ea-4e35-921f-1861f2d048f8" import="true">
+              <modifiers>
+                <modifier type="set" field="sortIndex" value="6"/>
+              </modifiers>
+            </entryLink>
+            <entryLink id="e6a6dd1f-1fdb-4021-9a59-9e002ac77c5d" name="Épée du Destin" hidden="false" collective="false" type="selectionEntry" targetId="9c39ddb2-3d35-44b5-bcef-9b3fdb6e6eb1" import="true">
+              <modifiers>
+                <modifier type="set" field="sortIndex" value="7"/>
+              </modifiers>
+            </entryLink>
+            <entryLink id="96b8bdf1-363a-4a5b-827f-a62e4d70c889" name="Épée de Mutilation" hidden="false" collective="false" type="selectionEntry" targetId="18b467f7-cc84-4555-8156-76b8384d6911" import="true">
+              <modifiers>
+                <modifier type="set" field="sortIndex" value="8"/>
+              </modifiers>
+            </entryLink>
+            <entryLink id="66b02972-22da-4013-bad1-932f02b2ccde" name="Épée de Puissance" hidden="false" collective="false" type="selectionEntry" targetId="68049fe9-4d54-4b6d-90bc-e5f7cb2d8f17" import="true">
+              <modifiers>
+                <modifier type="set" field="sortIndex" value="9"/>
+              </modifiers>
+            </entryLink>
+          </entryLinks>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+    </selectionEntry>
+    <selectionEntry id="447d4f1b-bc0d-47cd-b122-c6b39aa5908e" name="Nuées Démoniaques" hidden="false" collective="false" import="true" type="unit">
+      <profiles>
+        <profile id="5992c125-9cea-448b-977f-52eb22a23dd8" name="Nuées Démoniaques" typeId="d8687aaa-a205-4357-ac83-5ea33ad2a40b" typeName="Troupe" hidden="false">
+          <characteristics>
+            <characteristic name="Type" typeId="e30afdee-9093-47e6-ad32-acdc5becbf2b">Infanterie</characteristic>
+            <characteristic name="Attaques" typeId="42e80a7a-5921-484d-8dc9-b56a14a8bd2e">2</characteristic>
+            <characteristic name="Tir" typeId="6e519b1d-94a3-4581-aa5f-261c2123abcc">-</characteristic>
+            <characteristic name="Points de vie" typeId="084cbf61-a6cf-4a82-972b-bd2eb1eb1450">4</characteristic>
+            <characteristic name="Sauvegarde" typeId="a5c0a51e-dcd1-4f01-bfcf-6d9b4f3f3865">-</characteristic>
+            <characteristic name="Taille" typeId="04e18cc5-d2ec-47f4-9345-b15d905d1fd6">3</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="e0ce0854-8e0c-4fe8-b143-4c87a45e9148" name="Troupes" targetId="90a0760e-ce0e-4b4a-980e-75daf8d5f290" primary="true" hidden="false"/>
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="39ebea5a-f276-488c-bd59-ab4deb322383" value="40"/>
+        <cost name="BP" typeId="f4d4a8fe-2486-4ae4-a6fd-fcb159b7ec96" value="0.5"/>
+      </costs>
+      <modifiers>
+        <modifier type="set" field="sortIndex" value="3"/>
+        <modifier type="increment" field="232bb2f6-618d-4c3f-987c-14be1539c294" value="1">
+          <repeats>
+            <repeat field="limit::39ebea5a-f276-488c-bd59-ab4deb322383" scope="roster" value="1000" repeats="1" roundUp="false" childId="any" shared="true" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
+          </repeats>
+        </modifier>
+        <modifier type="increment" field="fa797d36-819a-4b2c-a746-d0ab0cd996ad" value="4">
+          <repeats>
+            <repeat field="limit::39ebea5a-f276-488c-bd59-ab4deb322383" scope="roster" value="1000" repeats="1" roundUp="false" childId="any" shared="true" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
+          </repeats>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint id="232bb2f6-618d-4c3f-987c-14be1539c294" type="min" value="0" field="selections" scope="roster" shared="true" includeChildSelections="true" includeChildForces="true" percentValue="false"/>
+        <constraint id="fa797d36-819a-4b2c-a746-d0ab0cd996ad" type="max" value="0" field="selections" scope="roster" shared="true" includeChildSelections="true" includeChildForces="true" percentValue="false"/>
+      </constraints>
+      <rules>
+        <rule id="74aff7ef-6c3f-4dc8-a7f7-45172fcf735f" name="Nuées Démoniaques" hidden="false">
+          <description>Ne sont pas repoussées par les tirs, sans jet de repoussement. Aucun objet magique.
+Source : Armées V1.03, p. 20–21</description>
+        </rule>
+      </rules>
+    </selectionEntry>
+    <selectionEntry id="9af53e91-ae6a-427d-b170-d14ea12e7bae" name="Cavalerie Démoniaques" hidden="false" collective="false" import="true" type="unit">
+      <profiles>
+        <profile id="82ba5e89-1609-4305-8db6-96c2f910f9c4" name="Cavalerie Démoniaques" typeId="d8687aaa-a205-4357-ac83-5ea33ad2a40b" typeName="Troupe" hidden="false">
+          <characteristics>
+            <characteristic name="Type" typeId="e30afdee-9093-47e6-ad32-acdc5becbf2b">Cavalerie</characteristic>
+            <characteristic name="Attaques" typeId="42e80a7a-5921-484d-8dc9-b56a14a8bd2e">4</characteristic>
+            <characteristic name="Tir" typeId="6e519b1d-94a3-4581-aa5f-261c2123abcc">-</characteristic>
+            <characteristic name="Points de vie" typeId="084cbf61-a6cf-4a82-972b-bd2eb1eb1450">3</characteristic>
+            <characteristic name="Sauvegarde" typeId="a5c0a51e-dcd1-4f01-bfcf-6d9b4f3f3865">5+</characteristic>
+            <characteristic name="Taille" typeId="04e18cc5-d2ec-47f4-9345-b15d905d1fd6">3</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="523904b5-2a2d-4a62-af8f-c0c3886758da" name="Troupes" targetId="90a0760e-ce0e-4b4a-980e-75daf8d5f290" primary="true" hidden="false"/>
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="39ebea5a-f276-488c-bd59-ab4deb322383" value="110"/>
+        <cost name="BP" typeId="f4d4a8fe-2486-4ae4-a6fd-fcb159b7ec96" value="0.5"/>
+      </costs>
+      <modifiers>
+        <modifier type="set" field="sortIndex" value="4"/>
+        <modifier type="increment" field="cb748823-3eaf-4244-8fee-c32f3676f176" value="3">
+          <repeats>
+            <repeat field="limit::39ebea5a-f276-488c-bd59-ab4deb322383" scope="roster" value="1000" repeats="1" roundUp="false" childId="any" shared="true" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
+          </repeats>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint id="cb748823-3eaf-4244-8fee-c32f3676f176" type="max" value="0" field="selections" scope="roster" shared="true" includeChildSelections="true" includeChildForces="true" percentValue="false"/>
+      </constraints>
+      <selectionEntryGroups>
+        <selectionEntryGroup id="061b690b-477b-46d1-a2fe-93b4884e5077" name="Objets magiques" hidden="false" collective="false">
+          <constraints>
+            <constraint id="c29be9b0-5c8c-4641-9954-0a080dff81b4" type="max" value="1" field="selections" scope="parent" shared="false" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
+          </constraints>
+          <entryLinks>
+            <entryLink id="0d60f183-15ba-46c4-b664-669a8173a4f2" name="Bannière de Bataille" hidden="false" collective="false" type="selectionEntry" targetId="ddb25072-d4a4-4a4a-a200-0f5cbbf34540" import="true">
+              <modifiers>
+                <modifier type="set" field="sortIndex" value="1"/>
+              </modifiers>
+            </entryLink>
+            <entryLink id="a5b4ba95-ced0-4883-a36a-5bcb12baab46" name="Bannière de Protection" hidden="false" collective="false" type="selectionEntry" targetId="7dc57a6c-8a80-45a0-b4e4-457eaace74ff" import="true">
+              <modifiers>
+                <modifier type="set" field="sortIndex" value="2"/>
+              </modifiers>
+            </entryLink>
+            <entryLink id="eb7047b2-2e3c-45c1-bc4e-2bcce7f7a405" name="Bannière de Robustesse" hidden="false" collective="false" type="selectionEntry" targetId="378e5566-fa46-4cc8-95b1-9ab30559f29f" import="true">
+              <modifiers>
+                <modifier type="set" field="sortIndex" value="3"/>
+              </modifiers>
+            </entryLink>
+            <entryLink id="af37ac23-8d60-44fc-a1a1-695a582adfe1" name="Bannière de Ténacité" hidden="false" collective="false" type="selectionEntry" targetId="c2e44333-980e-42ea-a256-2ee4b5ed9e50" import="true">
+              <modifiers>
+                <modifier type="set" field="sortIndex" value="4"/>
+              </modifiers>
+            </entryLink>
+            <entryLink id="92c92331-d297-48cb-a5b3-fe035cd109ce" name="Bannière de Chance" hidden="false" collective="false" type="selectionEntry" targetId="0874da22-ac24-4478-bda9-a8fe32437720" import="true">
+              <modifiers>
+                <modifier type="set" field="sortIndex" value="5"/>
+              </modifiers>
+            </entryLink>
+            <entryLink id="d267d5f2-faf6-4992-8f1f-3fbbffb7cc7a" name="Épée de Destruction" hidden="false" collective="false" type="selectionEntry" targetId="4d28187b-25ea-4e35-921f-1861f2d048f8" import="true">
+              <modifiers>
+                <modifier type="set" field="sortIndex" value="6"/>
+              </modifiers>
+            </entryLink>
+            <entryLink id="42b031ed-8152-4288-8aa5-75753290c6b8" name="Épée du Destin" hidden="false" collective="false" type="selectionEntry" targetId="9c39ddb2-3d35-44b5-bcef-9b3fdb6e6eb1" import="true">
+              <modifiers>
+                <modifier type="set" field="sortIndex" value="7"/>
+              </modifiers>
+            </entryLink>
+            <entryLink id="3fbd25e2-693e-4161-b66d-ef76b205694a" name="Épée de Mutilation" hidden="false" collective="false" type="selectionEntry" targetId="18b467f7-cc84-4555-8156-76b8384d6911" import="true">
+              <modifiers>
+                <modifier type="set" field="sortIndex" value="8"/>
+              </modifiers>
+            </entryLink>
+            <entryLink id="f9dc92d5-b1b1-42b5-930a-65b783027f8e" name="Épée de Puissance" hidden="false" collective="false" type="selectionEntry" targetId="68049fe9-4d54-4b6d-90bc-e5f7cb2d8f17" import="true">
+              <modifiers>
+                <modifier type="set" field="sortIndex" value="9"/>
+              </modifiers>
+            </entryLink>
+          </entryLinks>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+    </selectionEntry>
+    <selectionEntry id="8bf597b9-39a1-4720-af89-b1775af781ef" name="Chiens Démoniaques" hidden="false" collective="false" import="true" type="unit">
+      <profiles>
+        <profile id="9475e7ec-81eb-43be-9d3c-7012cffe3367" name="Chiens Démoniaques" typeId="d8687aaa-a205-4357-ac83-5ea33ad2a40b" typeName="Troupe" hidden="false">
+          <characteristics>
+            <characteristic name="Type" typeId="e30afdee-9093-47e6-ad32-acdc5becbf2b">Cavalerie</characteristic>
+            <characteristic name="Attaques" typeId="42e80a7a-5921-484d-8dc9-b56a14a8bd2e">3</characteristic>
+            <characteristic name="Tir" typeId="6e519b1d-94a3-4581-aa5f-261c2123abcc">-</characteristic>
+            <characteristic name="Points de vie" typeId="084cbf61-a6cf-4a82-972b-bd2eb1eb1450">3</characteristic>
+            <characteristic name="Sauvegarde" typeId="a5c0a51e-dcd1-4f01-bfcf-6d9b4f3f3865">5+</characteristic>
+            <characteristic name="Taille" typeId="04e18cc5-d2ec-47f4-9345-b15d905d1fd6">3</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="24033204-ac43-404c-9c5d-229b023e6582" name="Troupes" targetId="90a0760e-ce0e-4b4a-980e-75daf8d5f290" primary="true" hidden="false"/>
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="39ebea5a-f276-488c-bd59-ab4deb322383" value="90"/>
+        <cost name="BP" typeId="f4d4a8fe-2486-4ae4-a6fd-fcb159b7ec96" value="0.5"/>
+      </costs>
+      <modifiers>
+        <modifier type="set" field="sortIndex" value="5"/>
+        <modifier type="increment" field="4fc5fa9a-d6b2-461f-bac3-c24038b8a212" value="2">
+          <repeats>
+            <repeat field="limit::39ebea5a-f276-488c-bd59-ab4deb322383" scope="roster" value="1000" repeats="1" roundUp="false" childId="any" shared="true" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
+          </repeats>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint id="4fc5fa9a-d6b2-461f-bac3-c24038b8a212" type="max" value="0" field="selections" scope="roster" shared="true" includeChildSelections="true" includeChildForces="true" percentValue="false"/>
+      </constraints>
+      <selectionEntryGroups>
+        <selectionEntryGroup id="be794c86-2f80-444e-8527-f404e3a1deb6" name="Objets magiques" hidden="false" collective="false">
+          <constraints>
+            <constraint id="0278797d-f993-4e17-a764-4d9b76795ccf" type="max" value="1" field="selections" scope="parent" shared="false" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
+          </constraints>
+          <entryLinks>
+            <entryLink id="de1590b0-cc13-4beb-9abb-d6959f912f1c" name="Bannière de Bataille" hidden="false" collective="false" type="selectionEntry" targetId="ddb25072-d4a4-4a4a-a200-0f5cbbf34540" import="true">
+              <modifiers>
+                <modifier type="set" field="sortIndex" value="1"/>
+              </modifiers>
+            </entryLink>
+            <entryLink id="61812ae9-f26a-4adb-b7e1-7665360c3b4a" name="Bannière de Protection" hidden="false" collective="false" type="selectionEntry" targetId="7dc57a6c-8a80-45a0-b4e4-457eaace74ff" import="true">
+              <modifiers>
+                <modifier type="set" field="sortIndex" value="2"/>
+              </modifiers>
+            </entryLink>
+            <entryLink id="7a2a3f58-5208-4f47-9200-0a0e8b72923a" name="Bannière de Robustesse" hidden="false" collective="false" type="selectionEntry" targetId="378e5566-fa46-4cc8-95b1-9ab30559f29f" import="true">
+              <modifiers>
+                <modifier type="set" field="sortIndex" value="3"/>
+              </modifiers>
+            </entryLink>
+            <entryLink id="54580c49-27d5-457e-9968-ae77e050e03c" name="Bannière de Ténacité" hidden="false" collective="false" type="selectionEntry" targetId="c2e44333-980e-42ea-a256-2ee4b5ed9e50" import="true">
+              <modifiers>
+                <modifier type="set" field="sortIndex" value="4"/>
+              </modifiers>
+            </entryLink>
+            <entryLink id="3e32f43b-f634-41cf-ad19-18e70683e3b8" name="Bannière de Chance" hidden="false" collective="false" type="selectionEntry" targetId="0874da22-ac24-4478-bda9-a8fe32437720" import="true">
+              <modifiers>
+                <modifier type="set" field="sortIndex" value="5"/>
+              </modifiers>
+            </entryLink>
+            <entryLink id="bccbccb9-72ed-434b-a5f8-8f6f2d191432" name="Épée de Destruction" hidden="false" collective="false" type="selectionEntry" targetId="4d28187b-25ea-4e35-921f-1861f2d048f8" import="true">
+              <modifiers>
+                <modifier type="set" field="sortIndex" value="6"/>
+              </modifiers>
+            </entryLink>
+            <entryLink id="c3ca5757-87e5-445b-9e48-d859df77ba9d" name="Épée du Destin" hidden="false" collective="false" type="selectionEntry" targetId="9c39ddb2-3d35-44b5-bcef-9b3fdb6e6eb1" import="true">
+              <modifiers>
+                <modifier type="set" field="sortIndex" value="7"/>
+              </modifiers>
+            </entryLink>
+            <entryLink id="ba80772a-1540-4868-b7f8-c3b38d064059" name="Épée de Mutilation" hidden="false" collective="false" type="selectionEntry" targetId="18b467f7-cc84-4555-8156-76b8384d6911" import="true">
+              <modifiers>
+                <modifier type="set" field="sortIndex" value="8"/>
+              </modifiers>
+            </entryLink>
+            <entryLink id="3dbb6af0-2001-4dc0-a815-2248837d28a4" name="Épée de Puissance" hidden="false" collective="false" type="selectionEntry" targetId="68049fe9-4d54-4b6d-90bc-e5f7cb2d8f17" import="true">
+              <modifiers>
+                <modifier type="set" field="sortIndex" value="9"/>
+              </modifiers>
+            </entryLink>
+          </entryLinks>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+    </selectionEntry>
+    <selectionEntry id="7356eb52-6670-4468-8e20-4aadc1500059" name="Chars Démoniaques" hidden="false" collective="false" import="true" type="unit">
+      <profiles>
+        <profile id="c26d406a-0cd0-4161-9514-c24b5466fadb" name="Chars Démoniaques" typeId="d8687aaa-a205-4357-ac83-5ea33ad2a40b" typeName="Troupe" hidden="false">
+          <characteristics>
+            <characteristic name="Type" typeId="e30afdee-9093-47e6-ad32-acdc5becbf2b">Char</characteristic>
+            <characteristic name="Attaques" typeId="42e80a7a-5921-484d-8dc9-b56a14a8bd2e">3</characteristic>
+            <characteristic name="Tir" typeId="6e519b1d-94a3-4581-aa5f-261c2123abcc">-</characteristic>
+            <characteristic name="Points de vie" typeId="084cbf61-a6cf-4a82-972b-bd2eb1eb1450">3</characteristic>
+            <characteristic name="Sauvegarde" typeId="a5c0a51e-dcd1-4f01-bfcf-6d9b4f3f3865">5+</characteristic>
+            <characteristic name="Taille" typeId="04e18cc5-d2ec-47f4-9345-b15d905d1fd6">3</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="3b7f30ab-9a7c-4a40-949a-490ace4d32fa" name="Troupes" targetId="90a0760e-ce0e-4b4a-980e-75daf8d5f290" primary="true" hidden="false"/>
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="39ebea5a-f276-488c-bd59-ab4deb322383" value="95"/>
+        <cost name="BP" typeId="f4d4a8fe-2486-4ae4-a6fd-fcb159b7ec96" value="0.5"/>
+      </costs>
+      <modifiers>
+        <modifier type="set" field="sortIndex" value="6"/>
+        <modifier type="increment" field="a7a4d1a7-fcd8-4dcf-b6a7-02708a8baaa1" value="3">
+          <repeats>
+            <repeat field="limit::39ebea5a-f276-488c-bd59-ab4deb322383" scope="roster" value="1000" repeats="1" roundUp="false" childId="any" shared="true" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
+          </repeats>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint id="a7a4d1a7-fcd8-4dcf-b6a7-02708a8baaa1" type="max" value="0" field="selections" scope="roster" shared="true" includeChildSelections="true" includeChildForces="true" percentValue="false"/>
+      </constraints>
+      <selectionEntryGroups>
+        <selectionEntryGroup id="2d09d8ab-b3b8-4ec4-a32d-1350826b491c" name="Objets magiques" hidden="false" collective="false">
+          <constraints>
+            <constraint id="be1f9230-b298-484d-8b08-0dd175059ef4" type="max" value="1" field="selections" scope="parent" shared="false" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
+          </constraints>
+          <entryLinks>
+            <entryLink id="7b288e8c-7c3c-432b-852a-f687122bca92" name="Bannière de Bataille" hidden="false" collective="false" type="selectionEntry" targetId="ddb25072-d4a4-4a4a-a200-0f5cbbf34540" import="true">
+              <modifiers>
+                <modifier type="set" field="sortIndex" value="1"/>
+              </modifiers>
+            </entryLink>
+            <entryLink id="58672f95-1454-4667-8952-b8a9aba4900a" name="Bannière de Protection" hidden="false" collective="false" type="selectionEntry" targetId="7dc57a6c-8a80-45a0-b4e4-457eaace74ff" import="true">
+              <modifiers>
+                <modifier type="set" field="sortIndex" value="2"/>
+              </modifiers>
+            </entryLink>
+            <entryLink id="32d098ca-1402-4dfb-8179-10fa9d13f57b" name="Bannière de Robustesse" hidden="false" collective="false" type="selectionEntry" targetId="378e5566-fa46-4cc8-95b1-9ab30559f29f" import="true">
+              <modifiers>
+                <modifier type="set" field="sortIndex" value="3"/>
+              </modifiers>
+            </entryLink>
+            <entryLink id="02b79e31-6ce2-4d3f-8ee0-4697b6bc697b" name="Bannière de Ténacité" hidden="false" collective="false" type="selectionEntry" targetId="c2e44333-980e-42ea-a256-2ee4b5ed9e50" import="true">
+              <modifiers>
+                <modifier type="set" field="sortIndex" value="4"/>
+              </modifiers>
+            </entryLink>
+            <entryLink id="b60a6ce7-54d4-456c-bf87-b42402fc8ecb" name="Bannière de Chance" hidden="false" collective="false" type="selectionEntry" targetId="0874da22-ac24-4478-bda9-a8fe32437720" import="true">
+              <modifiers>
+                <modifier type="set" field="sortIndex" value="5"/>
+              </modifiers>
+            </entryLink>
+            <entryLink id="02bd9256-2f54-4284-8fd1-41909322083e" name="Épée de Destruction" hidden="false" collective="false" type="selectionEntry" targetId="4d28187b-25ea-4e35-921f-1861f2d048f8" import="true">
+              <modifiers>
+                <modifier type="set" field="sortIndex" value="6"/>
+              </modifiers>
+            </entryLink>
+            <entryLink id="83b46b58-5744-42dc-a8e6-8998d61eaed6" name="Épée du Destin" hidden="false" collective="false" type="selectionEntry" targetId="9c39ddb2-3d35-44b5-bcef-9b3fdb6e6eb1" import="true">
+              <modifiers>
+                <modifier type="set" field="sortIndex" value="7"/>
+              </modifiers>
+            </entryLink>
+            <entryLink id="e15dee70-c7e8-408c-adf9-3d4dd6d65e39" name="Épée de Mutilation" hidden="false" collective="false" type="selectionEntry" targetId="18b467f7-cc84-4555-8156-76b8384d6911" import="true">
+              <modifiers>
+                <modifier type="set" field="sortIndex" value="8"/>
+              </modifiers>
+            </entryLink>
+            <entryLink id="914afce3-e7de-4eeb-8347-503162e73433" name="Épée de Puissance" hidden="false" collective="false" type="selectionEntry" targetId="68049fe9-4d54-4b6d-90bc-e5f7cb2d8f17" import="true">
+              <modifiers>
+                <modifier type="set" field="sortIndex" value="9"/>
+              </modifiers>
+            </entryLink>
+          </entryLinks>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+    </selectionEntry>
+    <selectionEntry id="fabf1793-b991-4289-a92d-e1cf01378a96" name="Bêtes Démoniaques" hidden="false" collective="false" import="true" type="unit">
+      <profiles>
+        <profile id="56324c34-b6c2-4912-9660-2ac4478273ea" name="Bêtes Démoniaques" typeId="d8687aaa-a205-4357-ac83-5ea33ad2a40b" typeName="Troupe" hidden="false">
+          <characteristics>
+            <characteristic name="Type" typeId="e30afdee-9093-47e6-ad32-acdc5becbf2b">Monstre</characteristic>
+            <characteristic name="Attaques" typeId="42e80a7a-5921-484d-8dc9-b56a14a8bd2e">5</characteristic>
+            <characteristic name="Tir" typeId="6e519b1d-94a3-4581-aa5f-261c2123abcc">-</characteristic>
+            <characteristic name="Points de vie" typeId="084cbf61-a6cf-4a82-972b-bd2eb1eb1450">4</characteristic>
+            <characteristic name="Sauvegarde" typeId="a5c0a51e-dcd1-4f01-bfcf-6d9b4f3f3865">5+</characteristic>
+            <characteristic name="Taille" typeId="04e18cc5-d2ec-47f4-9345-b15d905d1fd6">3</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="a994ce22-5738-4f1a-ba94-4737139bb01b" name="Troupes" targetId="90a0760e-ce0e-4b4a-980e-75daf8d5f290" primary="true" hidden="false"/>
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="39ebea5a-f276-488c-bd59-ab4deb322383" value="200"/>
+        <cost name="BP" typeId="f4d4a8fe-2486-4ae4-a6fd-fcb159b7ec96" value="0.5"/>
+      </costs>
+      <modifiers>
+        <modifier type="set" field="sortIndex" value="7"/>
+        <modifier type="increment" field="0d104356-221a-4866-a4b3-d97ee5d09ed9" value="1">
+          <repeats>
+            <repeat field="limit::39ebea5a-f276-488c-bd59-ab4deb322383" scope="roster" value="1000" repeats="1" roundUp="false" childId="any" shared="true" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
+          </repeats>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint id="0d104356-221a-4866-a4b3-d97ee5d09ed9" type="max" value="0" field="selections" scope="roster" shared="true" includeChildSelections="true" includeChildForces="true" percentValue="false"/>
+      </constraints>
+    </selectionEntry>
+    <selectionEntry id="ab00274a-c441-4bf2-ae7b-fde1b334f523" name="Démons Volants" hidden="false" collective="false" import="true" type="unit">
+      <profiles>
+        <profile id="08ef5c07-5dd8-4e41-b686-fb1737619fb4" name="Démons Volants" typeId="d8687aaa-a205-4357-ac83-5ea33ad2a40b" typeName="Troupe" hidden="false">
+          <characteristics>
+            <characteristic name="Type" typeId="e30afdee-9093-47e6-ad32-acdc5becbf2b">Monstre</characteristic>
+            <characteristic name="Attaques" typeId="42e80a7a-5921-484d-8dc9-b56a14a8bd2e">2</characteristic>
+            <characteristic name="Tir" typeId="6e519b1d-94a3-4581-aa5f-261c2123abcc">-</characteristic>
+            <characteristic name="Points de vie" typeId="084cbf61-a6cf-4a82-972b-bd2eb1eb1450">3</characteristic>
+            <characteristic name="Sauvegarde" typeId="a5c0a51e-dcd1-4f01-bfcf-6d9b4f3f3865">5+</characteristic>
+            <characteristic name="Taille" typeId="04e18cc5-d2ec-47f4-9345-b15d905d1fd6">3</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="a10115b7-3393-4022-9986-1b34016cbf70" name="Troupes" targetId="90a0760e-ce0e-4b4a-980e-75daf8d5f290" primary="true" hidden="false"/>
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="39ebea5a-f276-488c-bd59-ab4deb322383" value="80"/>
+        <cost name="BP" typeId="f4d4a8fe-2486-4ae4-a6fd-fcb159b7ec96" value="0.5"/>
+      </costs>
+      <modifiers>
+        <modifier type="set" field="sortIndex" value="8"/>
+        <modifier type="increment" field="530d1a7d-78aa-4a6c-92c1-053f547c8eab" value="1">
+          <repeats>
+            <repeat field="limit::39ebea5a-f276-488c-bd59-ab4deb322383" scope="roster" value="1000" repeats="1" roundUp="false" childId="any" shared="true" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
+          </repeats>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint id="530d1a7d-78aa-4a6c-92c1-053f547c8eab" type="max" value="0" field="selections" scope="roster" shared="true" includeChildSelections="true" includeChildForces="true" percentValue="false"/>
+      </constraints>
+      <rules>
+        <rule id="11317229-7760-42c9-b74a-99f4d20dc11a" name="Démons Volants" hidden="false">
+          <description>Vol. Soclage comme l’infanterie, face à une longueur.
+Source : Armées V1.03, p. 20–21</description>
+        </rule>
+      </rules>
+    </selectionEntry>
+    <selectionEntry id="1c1aeb68-2da7-4b57-b725-94d2e14677b0" name="Démon Majeur" hidden="false" collective="false" import="true" type="unit">
+      <profiles>
+        <profile id="568b4e09-3bd8-4542-9b2d-fce592842fce" name="Démon Majeur" typeId="d8687aaa-a205-4357-ac83-5ea33ad2a40b" typeName="Troupe" hidden="false">
+          <characteristics>
+            <characteristic name="Type" typeId="e30afdee-9093-47e6-ad32-acdc5becbf2b">Monstre</characteristic>
+            <characteristic name="Attaques" typeId="42e80a7a-5921-484d-8dc9-b56a14a8bd2e">6</characteristic>
+            <characteristic name="Tir" typeId="6e519b1d-94a3-4581-aa5f-261c2123abcc">-</characteristic>
+            <characteristic name="Points de vie" typeId="084cbf61-a6cf-4a82-972b-bd2eb1eb1450">6</characteristic>
+            <characteristic name="Sauvegarde" typeId="a5c0a51e-dcd1-4f01-bfcf-6d9b4f3f3865">5+</characteristic>
+            <characteristic name="Taille" typeId="04e18cc5-d2ec-47f4-9345-b15d905d1fd6">1</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="3f0562f6-2656-47a3-9653-07df5716e332" name="Troupes" targetId="90a0760e-ce0e-4b4a-980e-75daf8d5f290" primary="true" hidden="false"/>
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="39ebea5a-f276-488c-bd59-ab4deb322383" value="150"/>
+        <cost name="BP" typeId="f4d4a8fe-2486-4ae4-a6fd-fcb159b7ec96" value="0.5"/>
+      </costs>
+      <modifiers>
+        <modifier type="set" field="sortIndex" value="9"/>
+        <modifier type="increment" field="9fe12813-e4c5-4d1f-9e31-9ac9277383b8" value="1">
+          <repeats>
+            <repeat field="limit::39ebea5a-f276-488c-bd59-ab4deb322383" scope="roster" value="1000" repeats="1" roundUp="false" childId="any" shared="true" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
+          </repeats>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint id="9fe12813-e4c5-4d1f-9e31-9ac9277383b8" type="max" value="0" field="selections" scope="roster" shared="true" includeChildSelections="true" includeChildForces="true" percentValue="false"/>
+      </constraints>
+      <rules>
+        <rule id="bda7eff3-a36d-4618-842c-6a1bbf955fc6" name="Démon Majeur" hidden="false">
+          <description>Vol, Terreur. À la fin d’une phase de tir ou de combat, s’il a subi 3 à 5 blessures, annuler ces blessures et réduire définitivement ses attaques et PV à 3.
+Source : Armées V1.03, p. 20–21</description>
+        </rule>
+      </rules>
+    </selectionEntry>
+    <selectionEntry id="544d516a-2c79-4424-ac32-62631ee43c56" name="Archi Démon" hidden="false" collective="false" import="true" type="model">
+      <profiles>
+        <profile id="a4bd5a5a-4a0c-44d8-990c-c959d1b6392b" name="Archi Démon" typeId="643207c1-e35a-4be2-9908-0ed0dc70e6e0" typeName="Commandant" hidden="false">
+          <characteristics>
+            <characteristic name="Type" typeId="e30afdee-9093-47e6-ad32-acdc5becbf2b">Général</characteristic>
+            <characteristic name="Attaques" typeId="42e80a7a-5921-484d-8dc9-b56a14a8bd2e">+2</characteristic>
+            <characteristic name="Commandement" typeId="66348a09-7d51-4fdb-9f17-138323d80fd9">9</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="59b23f85-53f8-4d37-984e-a30af6569442" name="Commandants" targetId="6733a1e3-17e0-4004-adda-973434f3af51" primary="true" hidden="false"/>
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="39ebea5a-f276-488c-bd59-ab4deb322383" value="125"/>
+      </costs>
+      <modifiers>
+        <modifier type="set" field="sortIndex" value="101"/>
+      </modifiers>
+      <constraints>
+        <constraint id="303d4c39-a2a8-430f-81f2-d1ed722938a2" type="min" value="1" field="selections" scope="roster" shared="true" includeChildSelections="true" includeChildForces="true" percentValue="false"/>
+        <constraint id="3a8119ca-eb90-4b8e-b58b-f2e51d667d33" type="max" value="1" field="selections" scope="roster" shared="true" includeChildSelections="true" includeChildForces="true" percentValue="false"/>
+      </constraints>
+      <rules>
+        <rule id="745ee747-b824-4060-bcad-59eb49bce60b" name="Archi Démon" hidden="false">
+          <description>Général, rayon de commandement 100 cm. Peut devenir sorcier pour 25 points et alors accéder aussi aux objets magiques des sorciers.
+Source : Armées V1.03, p. 20–21</description>
+        </rule>
+      </rules>
+      <selectionEntryGroups>
+        <selectionEntryGroup id="ee3254ed-b206-4352-aaf5-f19c030337c3" name="Améliorations" hidden="false" collective="false">
+          <entryLinks>
+            <entryLink id="93a8462a-0908-46d2-8c56-597695060106" name="Faveur des Dieux" hidden="false" collective="false" type="selectionEntry" targetId="ce6161e0-bde6-40b1-a26b-802efd0afdff" import="true">
+              <modifiers>
+                <modifier type="set" field="sortIndex" value="1"/>
+              </modifiers>
+              <constraints>
+                <constraint id="9108c9eb-4786-46bc-8ffa-83d708975791" type="max" value="1" field="selections" scope="parent" shared="false" includeChildSelections="true" includeChildForces="false" percentValue="false"/>
+              </constraints>
+            </entryLink>
+            <entryLink id="6c774e61-b5bd-4a82-a4bd-2da3040c7560" name="Ailes Ténébreuses" hidden="false" collective="false" type="selectionEntry" targetId="a29525be-095c-49d0-8468-66ba9ea95d30" import="true">
+              <modifiers>
+                <modifier type="set" field="sortIndex" value="2"/>
+              </modifiers>
+              <constraints>
+                <constraint id="52ccb132-936a-4b42-a35b-cac791f93fa9" type="max" value="1" field="selections" scope="parent" shared="false" includeChildSelections="true" includeChildForces="false" percentValue="false"/>
+              </constraints>
+            </entryLink>
+            <entryLink id="f3a07f8a-e8ae-44ba-9023-db32876ce24a" name="Amélioration Sorcier" hidden="false" collective="false" type="selectionEntry" targetId="439bfb40-dc6b-439d-881c-32582a38f731" import="true">
+              <modifiers>
+                <modifier type="set" field="sortIndex" value="3"/>
+              </modifiers>
+              <constraints>
+                <constraint id="f7692b8c-7054-40d9-b051-26810ae3f16c" type="max" value="1" field="selections" scope="parent" shared="false" includeChildSelections="true" includeChildForces="false" percentValue="false"/>
+              </constraints>
+            </entryLink>
+          </entryLinks>
+        </selectionEntryGroup>
+        <selectionEntryGroup id="95ae38f4-e4a8-4ccf-a389-7ce2df6a569b" name="Objets magiques" hidden="false" collective="false">
+          <constraints>
+            <constraint id="a6eda1ec-ac2a-4366-a819-05fcd5bf24ba" type="max" value="1" field="selections" scope="parent" shared="false" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
+          </constraints>
+          <entryLinks>
+            <entryLink id="22ee6bb0-3f70-4bfe-9dae-b961e386f72b" name="Épée de Destruction" hidden="false" collective="false" type="selectionEntry" targetId="4d28187b-25ea-4e35-921f-1861f2d048f8" import="true">
+              <modifiers>
+                <modifier type="set" field="sortIndex" value="6"/>
+              </modifiers>
+            </entryLink>
+            <entryLink id="fd24e3b0-1e87-49fa-a0ff-847d0a5e08e8" name="Épée du Destin" hidden="false" collective="false" type="selectionEntry" targetId="9c39ddb2-3d35-44b5-bcef-9b3fdb6e6eb1" import="true">
+              <modifiers>
+                <modifier type="set" field="sortIndex" value="7"/>
+              </modifiers>
+            </entryLink>
+            <entryLink id="b8e50c98-c5bc-4736-aeef-61ae18d00852" name="Épée de Mutilation" hidden="false" collective="false" type="selectionEntry" targetId="18b467f7-cc84-4555-8156-76b8384d6911" import="true">
+              <modifiers>
+                <modifier type="set" field="sortIndex" value="8"/>
+              </modifiers>
+            </entryLink>
+            <entryLink id="8b96f80e-d845-4469-aaa0-15c290a0dee0" name="Épée de Puissance" hidden="false" collective="false" type="selectionEntry" targetId="68049fe9-4d54-4b6d-90bc-e5f7cb2d8f17" import="true">
+              <modifiers>
+                <modifier type="set" field="sortIndex" value="9"/>
+              </modifiers>
+            </entryLink>
+            <entryLink id="9112691c-a36d-49d3-90be-a271598f5900" name="Couronne de Commandement" hidden="false" collective="false" type="selectionEntry" targetId="7a6ab30f-a412-4ae1-911a-30daece6dc38" import="true">
+              <modifiers>
+                <modifier type="set" field="sortIndex" value="10"/>
+              </modifiers>
+            </entryLink>
+            <entryLink id="5d584542-46cc-4023-9019-61c9ab1cb990" name="Heaume de Domination" hidden="false" collective="false" type="selectionEntry" targetId="cacfdcd5-7f6c-4e14-a7ba-d25bc2591f71" import="true">
+              <modifiers>
+                <modifier type="set" field="sortIndex" value="11"/>
+              </modifiers>
+            </entryLink>
+            <entryLink id="d5362e42-9e0a-4975-ad5c-414ad8e3afcb" name="Orbe de Majesté" hidden="false" collective="false" type="selectionEntry" targetId="391f4d9c-7a52-42eb-a0b9-a08bfb780c48" import="true">
+              <modifiers>
+                <modifier type="set" field="sortIndex" value="13"/>
+              </modifiers>
+            </entryLink>
+            <entryLink id="136017b9-d2c5-4d83-bd35-6bf8337b4457" name="Sceptre de Souveraineté" hidden="false" collective="false" type="selectionEntry" targetId="a43181e3-021a-4acc-84f9-fc33e7e132b2" import="true">
+              <modifiers>
+                <modifier type="set" field="sortIndex" value="15"/>
+              </modifiers>
+            </entryLink>
+            <entryLink id="3b57c248-61a8-486f-b1d1-ebd65aa76f8f" name="Anneau de Sorcellerie" hidden="true" collective="false" type="selectionEntry" targetId="a72bdb5a-2820-445f-bef4-8a470128d75a" import="true">
+              <modifiers>
+                <modifier type="set" field="sortIndex" value="12"/>
+                <modifier type="set" field="hidden" value="false">
+                  <conditions>
+                    <condition type="atLeast" field="selections" scope="parent" value="1" childId="439bfb40-dc6b-439d-881c-32582a38f731" shared="true" includeChildSelections="true" includeChildForces="true" percentValue="false"/>
+                  </conditions>
+                </modifier>
+              </modifiers>
+            </entryLink>
+            <entryLink id="961e3b90-2b30-45cf-8584-745ecfb610ec" name="Bâton d’Envoûtement" hidden="true" collective="false" type="selectionEntry" targetId="22dddc8f-b71b-4f30-ad8f-c07aca2dd0be" import="true">
+              <modifiers>
+                <modifier type="set" field="sortIndex" value="14"/>
+                <modifier type="set" field="hidden" value="false">
+                  <conditions>
+                    <condition type="atLeast" field="selections" scope="parent" value="1" childId="439bfb40-dc6b-439d-881c-32582a38f731" shared="true" includeChildSelections="true" includeChildForces="true" percentValue="false"/>
+                  </conditions>
+                </modifier>
+              </modifiers>
+            </entryLink>
+            <entryLink id="a25a6e43-706c-4e5a-a1dc-0c4066896c04" name="Parchemin d’Anti-Magie" hidden="true" collective="false" type="selectionEntry" targetId="87f4b094-47f0-4119-b987-2ce63b5bf918" import="true">
+              <modifiers>
+                <modifier type="set" field="sortIndex" value="16"/>
+                <modifier type="set" field="hidden" value="false">
+                  <conditions>
+                    <condition type="atLeast" field="selections" scope="parent" value="1" childId="439bfb40-dc6b-439d-881c-32582a38f731" shared="true" includeChildSelections="true" includeChildForces="true" percentValue="false"/>
+                  </conditions>
+                </modifier>
+              </modifiers>
+            </entryLink>
+            <entryLink id="96854e8a-e33d-4d65-9f04-bac1ea46a28a" name="Baguette de Pouvoir" hidden="true" collective="false" type="selectionEntry" targetId="2799b064-8951-4004-a7f2-e1511700070f" import="true">
+              <modifiers>
+                <modifier type="set" field="sortIndex" value="17"/>
+                <modifier type="set" field="hidden" value="false">
+                  <conditions>
+                    <condition type="atLeast" field="selections" scope="parent" value="1" childId="439bfb40-dc6b-439d-881c-32582a38f731" shared="true" includeChildSelections="true" includeChildForces="true" percentValue="false"/>
+                  </conditions>
+                </modifier>
+              </modifiers>
+            </entryLink>
+            <entryLink id="10cb90aa-0d01-4023-b614-a608a61c9c56" name="Bâton de Répétition" hidden="true" collective="false" type="selectionEntry" targetId="5834b8da-da97-4405-9259-efff1d43d45a" import="true">
+              <modifiers>
+                <modifier type="set" field="sortIndex" value="18"/>
+                <modifier type="set" field="hidden" value="false">
+                  <conditions>
+                    <condition type="atLeast" field="selections" scope="parent" value="1" childId="439bfb40-dc6b-439d-881c-32582a38f731" shared="true" includeChildSelections="true" includeChildForces="true" percentValue="false"/>
+                  </conditions>
+                </modifier>
+              </modifiers>
+            </entryLink>
+          </entryLinks>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+    </selectionEntry>
+    <selectionEntry id="3d05a8bd-dbd3-499e-a6d6-c07f54485710" name="Seigneur Démon (Héros)" hidden="false" collective="false" import="true" type="model">
+      <profiles>
+        <profile id="f5d02c30-11fc-4647-a40c-8f282f86ebf5" name="Seigneur Démon (Héros)" typeId="643207c1-e35a-4be2-9908-0ed0dc70e6e0" typeName="Commandant" hidden="false">
+          <characteristics>
+            <characteristic name="Type" typeId="e30afdee-9093-47e6-ad32-acdc5becbf2b">Héros</characteristic>
+            <characteristic name="Attaques" typeId="42e80a7a-5921-484d-8dc9-b56a14a8bd2e">+2</characteristic>
+            <characteristic name="Commandement" typeId="66348a09-7d51-4fdb-9f17-138323d80fd9">8</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="aaae4476-d3da-44b9-8cbc-bab46b4c7116" name="Commandants" targetId="6733a1e3-17e0-4004-adda-973434f3af51" primary="true" hidden="false"/>
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="39ebea5a-f276-488c-bd59-ab4deb322383" value="90"/>
+      </costs>
+      <modifiers>
+        <modifier type="set" field="sortIndex" value="102"/>
+        <modifier type="increment" field="8ecc5e31-425c-4d6a-b3f9-925fa7c93271" value="2">
+          <repeats>
+            <repeat field="limit::39ebea5a-f276-488c-bd59-ab4deb322383" scope="roster" value="1000" repeats="1" roundUp="false" childId="any" shared="true" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
+          </repeats>
+        </modifier>
+        <modifier type="decrement" field="8ecc5e31-425c-4d6a-b3f9-925fa7c93271" value="1">
+          <repeats>
+            <repeat field="selections" scope="roster" value="1" repeats="1" roundUp="false" childId="41acd0ac-5d64-4701-b4c1-b8ecd8dec747" shared="true" includeChildSelections="true" includeChildForces="true" percentValue="false"/>
+          </repeats>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint id="8ecc5e31-425c-4d6a-b3f9-925fa7c93271" type="max" value="0" field="selections" scope="roster" shared="true" includeChildSelections="true" includeChildForces="true" percentValue="false"/>
+      </constraints>
+      <rules>
+        <rule id="b8fd5c8f-ba90-49db-93db-9a6ad94ab5f1" name="Seigneur Démon (Héros)" hidden="false">
+          <description>Maximum commun de 2 Seigneurs Démons (Héros et Sorciers confondus) par tranche de 1000 points.
+Source : Armées V1.03, p. 20–21</description>
+        </rule>
+      </rules>
+      <selectionEntryGroups>
+        <selectionEntryGroup id="6bc34d34-498f-419d-bdb0-8d8b3274a044" name="Améliorations" hidden="false" collective="false">
+          <entryLinks>
+            <entryLink id="e6b348ae-ff24-4cbd-9d7b-e0f823d38094" name="Faveur des Dieux" hidden="false" collective="false" type="selectionEntry" targetId="ce6161e0-bde6-40b1-a26b-802efd0afdff" import="true">
+              <modifiers>
+                <modifier type="set" field="sortIndex" value="1"/>
+              </modifiers>
+              <constraints>
+                <constraint id="91d1fed0-bda7-47ea-bbb5-e048997362f4" type="max" value="1" field="selections" scope="parent" shared="false" includeChildSelections="true" includeChildForces="false" percentValue="false"/>
+              </constraints>
+            </entryLink>
+            <entryLink id="ff4d160a-de83-42b8-a648-d64a217d2eb4" name="Ailes Ténébreuses" hidden="false" collective="false" type="selectionEntry" targetId="a29525be-095c-49d0-8468-66ba9ea95d30" import="true">
+              <modifiers>
+                <modifier type="set" field="sortIndex" value="2"/>
+              </modifiers>
+              <constraints>
+                <constraint id="ad772d34-5d65-4890-8eb5-f0a670abc2c3" type="max" value="1" field="selections" scope="parent" shared="false" includeChildSelections="true" includeChildForces="false" percentValue="false"/>
+              </constraints>
+            </entryLink>
+          </entryLinks>
+        </selectionEntryGroup>
+        <selectionEntryGroup id="90839554-deb2-44ac-8380-935d7d18cf5c" name="Objets magiques" hidden="false" collective="false">
+          <constraints>
+            <constraint id="c392568d-9cea-44ab-befd-3cb7d80774b1" type="max" value="1" field="selections" scope="parent" shared="false" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
+          </constraints>
+          <entryLinks>
+            <entryLink id="86611c89-b11c-4eb1-a82a-627a5259a353" name="Épée de Destruction" hidden="false" collective="false" type="selectionEntry" targetId="4d28187b-25ea-4e35-921f-1861f2d048f8" import="true">
+              <modifiers>
+                <modifier type="set" field="sortIndex" value="6"/>
+              </modifiers>
+            </entryLink>
+            <entryLink id="f5135c51-c898-46d4-86f7-88093f3085c0" name="Épée du Destin" hidden="false" collective="false" type="selectionEntry" targetId="9c39ddb2-3d35-44b5-bcef-9b3fdb6e6eb1" import="true">
+              <modifiers>
+                <modifier type="set" field="sortIndex" value="7"/>
+              </modifiers>
+            </entryLink>
+            <entryLink id="ec032592-3da0-4a44-a988-00f4a82ad644" name="Épée de Mutilation" hidden="false" collective="false" type="selectionEntry" targetId="18b467f7-cc84-4555-8156-76b8384d6911" import="true">
+              <modifiers>
+                <modifier type="set" field="sortIndex" value="8"/>
+              </modifiers>
+            </entryLink>
+            <entryLink id="4f2b2926-e3e1-4f7d-b3ad-a591d0964f1d" name="Épée de Puissance" hidden="false" collective="false" type="selectionEntry" targetId="68049fe9-4d54-4b6d-90bc-e5f7cb2d8f17" import="true">
+              <modifiers>
+                <modifier type="set" field="sortIndex" value="9"/>
+              </modifiers>
+            </entryLink>
+          </entryLinks>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+    </selectionEntry>
+    <selectionEntry id="41acd0ac-5d64-4701-b4c1-b8ecd8dec747" name="Seigneur Démon (Sorcier)" hidden="false" collective="false" import="true" type="model">
+      <profiles>
+        <profile id="525d0d22-adeb-42bc-bd11-9eff9280913d" name="Seigneur Démon (Sorcier)" typeId="643207c1-e35a-4be2-9908-0ed0dc70e6e0" typeName="Commandant" hidden="false">
+          <characteristics>
+            <characteristic name="Type" typeId="e30afdee-9093-47e6-ad32-acdc5becbf2b">Sorcier</characteristic>
+            <characteristic name="Attaques" typeId="42e80a7a-5921-484d-8dc9-b56a14a8bd2e">+1</characteristic>
+            <characteristic name="Commandement" typeId="66348a09-7d51-4fdb-9f17-138323d80fd9">8</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink id="ea7e16b9-0a27-4c81-bca7-ce4a54715945" name="Commandants" targetId="6733a1e3-17e0-4004-adda-973434f3af51" primary="true" hidden="false"/>
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="39ebea5a-f276-488c-bd59-ab4deb322383" value="90"/>
+      </costs>
+      <modifiers>
+        <modifier type="set" field="sortIndex" value="103"/>
+        <modifier type="increment" field="1f122953-e48b-48c3-8c7d-e56da1259140" value="2">
+          <repeats>
+            <repeat field="limit::39ebea5a-f276-488c-bd59-ab4deb322383" scope="roster" value="1000" repeats="1" roundUp="false" childId="any" shared="true" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
+          </repeats>
+        </modifier>
+        <modifier type="decrement" field="1f122953-e48b-48c3-8c7d-e56da1259140" value="1">
+          <repeats>
+            <repeat field="selections" scope="roster" value="1" repeats="1" roundUp="false" childId="3d05a8bd-dbd3-499e-a6d6-c07f54485710" shared="true" includeChildSelections="true" includeChildForces="true" percentValue="false"/>
+          </repeats>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint id="1f122953-e48b-48c3-8c7d-e56da1259140" type="max" value="0" field="selections" scope="roster" shared="true" includeChildSelections="true" includeChildForces="true" percentValue="false"/>
+      </constraints>
+      <rules>
+        <rule id="5e8b8bf4-e98d-48f5-b653-25132ec1edbf" name="Seigneur Démon (Sorcier)" hidden="false">
+          <description>Maximum commun de 2 Seigneurs Démons (Héros et Sorciers confondus) par tranche de 1000 points.
+Source : Armées V1.03, p. 20–21</description>
+        </rule>
+        <rule id="c0ac7947-956b-43ea-ab53-f3b8c70809f9" name="Invoquer les Démons" hidden="false">
+          <description>4+ ; 60 cm, sans ligne de vue. Une unité démoniaque ayant perdu 1 ou 2 socles sur 3 récupère un socle en formation, éventuellement au contact ; compte comme ayant chargé si l’unité a chargé. Impossible sans emplacement valide.
+Source : Armées V1.03, p. 20–21</description>
+        </rule>
+        <rule id="3a9c8e54-a4a9-442e-95ef-6a78f8d830ca" name="Rage Démoniaque" hidden="false">
+          <description>5+ ; 30 cm. Toutes les unités amies à portée gagnent +1 attaque par unité jusqu’à la fin de la prochaine phase de combat ; socle choisi à chaque round.
+Source : Armées V1.03, p. 20–21</description>
+        </rule>
+        <rule id="3bb08a48-9b04-41e9-8eb4-69d732f27ade" name="Rafale Magique" hidden="false">
+          <description>5+ ; 30 cm, ligne de vue, ennemi hors combat : 3 attaques de tir ignorant l’armure, repoussement normal.
+Source : Armées V1.03, p. 20–21</description>
+        </rule>
+        <rule id="73a47724-6bb5-4eee-8891-888638c2d064" name="Frénésie Chaotique" hidden="false">
+          <description>6+ ; 30 cm, sans ligne de vue, unité amie au combat. Relance des attaques ratées jusqu’à la fin de la prochaine phase de combat ; pas de relance d’une relance, ni d’effet sur les personnages.
+Source : Armées V1.03, p. 20–21</description>
+        </rule>
+      </rules>
+      <selectionEntryGroups>
+        <selectionEntryGroup id="02234592-24d5-470b-9020-63061282077d" name="Améliorations" hidden="false" collective="false">
+          <entryLinks>
+            <entryLink id="15d90adc-ea5f-4759-a70c-d3a24d566a39" name="Faveur des Dieux" hidden="false" collective="false" type="selectionEntry" targetId="ce6161e0-bde6-40b1-a26b-802efd0afdff" import="true">
+              <modifiers>
+                <modifier type="set" field="sortIndex" value="1"/>
+              </modifiers>
+              <constraints>
+                <constraint id="44ae7eb2-394a-4e09-a35f-c73c7a1305b6" type="max" value="1" field="selections" scope="parent" shared="false" includeChildSelections="true" includeChildForces="false" percentValue="false"/>
+              </constraints>
+            </entryLink>
+            <entryLink id="ce99fe5f-4f3e-4dfb-a625-fc3803c92462" name="Ailes Ténébreuses" hidden="false" collective="false" type="selectionEntry" targetId="a29525be-095c-49d0-8468-66ba9ea95d30" import="true">
+              <modifiers>
+                <modifier type="set" field="sortIndex" value="2"/>
+              </modifiers>
+              <constraints>
+                <constraint id="14551468-ef0d-40cb-a462-739af05da492" type="max" value="1" field="selections" scope="parent" shared="false" includeChildSelections="true" includeChildForces="false" percentValue="false"/>
+              </constraints>
+            </entryLink>
+          </entryLinks>
+        </selectionEntryGroup>
+        <selectionEntryGroup id="71c7ef4d-8767-4b9e-84b2-7a120dae6121" name="Objets magiques" hidden="false" collective="false">
+          <constraints>
+            <constraint id="1aa9f788-852e-478f-aaf6-c6179a58e519" type="max" value="1" field="selections" scope="parent" shared="false" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
+          </constraints>
+          <entryLinks>
+            <entryLink id="38fc61b0-314c-433a-80dd-c69590ecc7ac" name="Épée de Destruction" hidden="false" collective="false" type="selectionEntry" targetId="4d28187b-25ea-4e35-921f-1861f2d048f8" import="true">
+              <modifiers>
+                <modifier type="set" field="sortIndex" value="6"/>
+              </modifiers>
+            </entryLink>
+            <entryLink id="cd1d095c-8d3b-43b4-9b18-99f41ec233f5" name="Épée du Destin" hidden="false" collective="false" type="selectionEntry" targetId="9c39ddb2-3d35-44b5-bcef-9b3fdb6e6eb1" import="true">
+              <modifiers>
+                <modifier type="set" field="sortIndex" value="7"/>
+              </modifiers>
+            </entryLink>
+            <entryLink id="0939eee6-ef64-401b-aeeb-f121cd85749f" name="Épée de Mutilation" hidden="false" collective="false" type="selectionEntry" targetId="18b467f7-cc84-4555-8156-76b8384d6911" import="true">
+              <modifiers>
+                <modifier type="set" field="sortIndex" value="8"/>
+              </modifiers>
+            </entryLink>
+            <entryLink id="a642a342-68e3-4da6-be6e-2bb8d2e0dce7" name="Épée de Puissance" hidden="false" collective="false" type="selectionEntry" targetId="68049fe9-4d54-4b6d-90bc-e5f7cb2d8f17" import="true">
+              <modifiers>
+                <modifier type="set" field="sortIndex" value="9"/>
+              </modifiers>
+            </entryLink>
+            <entryLink id="b2263e00-0928-456d-aaaa-d7abe46ee6fc" name="Anneau de Sorcellerie" hidden="false" collective="false" type="selectionEntry" targetId="a72bdb5a-2820-445f-bef4-8a470128d75a" import="true">
+              <modifiers>
+                <modifier type="set" field="sortIndex" value="12"/>
+              </modifiers>
+            </entryLink>
+            <entryLink id="5698a1b3-ff80-4d7c-9118-81e65ad9c0c1" name="Bâton d’Envoûtement" hidden="false" collective="false" type="selectionEntry" targetId="22dddc8f-b71b-4f30-ad8f-c07aca2dd0be" import="true">
+              <modifiers>
+                <modifier type="set" field="sortIndex" value="14"/>
+              </modifiers>
+            </entryLink>
+            <entryLink id="9493b959-5b99-4ecf-af8e-ec78eac72368" name="Parchemin d’Anti-Magie" hidden="false" collective="false" type="selectionEntry" targetId="87f4b094-47f0-4119-b987-2ce63b5bf918" import="true">
+              <modifiers>
+                <modifier type="set" field="sortIndex" value="16"/>
+              </modifiers>
+            </entryLink>
+            <entryLink id="d507887b-3f9c-4dfb-8542-682fd4b7f106" name="Baguette de Pouvoir" hidden="false" collective="false" type="selectionEntry" targetId="2799b064-8951-4004-a7f2-e1511700070f" import="true">
+              <modifiers>
+                <modifier type="set" field="sortIndex" value="17"/>
+              </modifiers>
+            </entryLink>
+            <entryLink id="4b0d3721-6b0e-4a87-9f04-2789b2ecd70a" name="Bâton de Répétition" hidden="false" collective="false" type="selectionEntry" targetId="5834b8da-da97-4405-9259-efff1d43d45a" import="true">
+              <modifiers>
+                <modifier type="set" field="sortIndex" value="18"/>
+              </modifiers>
+            </entryLink>
+          </entryLinks>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+    </selectionEntry>
+  </selectionEntries>
+  <sharedSelectionEntries>
+    <selectionEntry id="ce6161e0-bde6-40b1-a26b-802efd0afdff" name="Faveur des Dieux" hidden="false" collective="false" type="upgrade" import="true">
+      <costs>
+        <cost name="pts" typeId="39ebea5a-f276-488c-bd59-ab4deb322383" value="50"/>
+      </costs>
+      <modifiers>
+        <modifier type="set" field="sortIndex" value="1"/>
+        <modifier type="increment" field="e8f1a5c9-1da5-4609-906e-66bc135cfe01" value="1">
+          <repeats>
+            <repeat field="limit::39ebea5a-f276-488c-bd59-ab4deb322383" scope="roster" value="1000" repeats="1" roundUp="false" childId="any" shared="true" includeChildSelections="false" includeChildForces="false" percentValue="false"/>
+          </repeats>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint id="e8f1a5c9-1da5-4609-906e-66bc135cfe01" type="max" value="0" field="selections" scope="roster" shared="true" includeChildSelections="true" includeChildForces="true" percentValue="false"/>
+      </constraints>
+      <rules>
+        <rule id="8afdf266-27f7-4a4d-acb7-edcff6f0151d" name="Faveur des Dieux" hidden="false">
+          <description>+1 attaque et Terreur ; accessible à l’Archidémon et aux Seigneurs Démons.
+Source : Armées V1.03, p. 20–21</description>
+        </rule>
+      </rules>
+    </selectionEntry>
+    <selectionEntry id="a29525be-095c-49d0-8468-66ba9ea95d30" name="Ailes Ténébreuses" hidden="false" collective="false" type="upgrade" import="true">
+      <costs>
+        <cost name="pts" typeId="39ebea5a-f276-488c-bd59-ab4deb322383" value="10"/>
+      </costs>
+      <modifiers>
+        <modifier type="set" field="sortIndex" value="2"/>
+      </modifiers>
+      <constraints>
+        <constraint id="e224e621-8d45-47fa-bfc6-034269c7aac0" type="max" value="1" field="selections" scope="roster" shared="true" includeChildSelections="true" includeChildForces="true" percentValue="false"/>
+      </constraints>
+      <rules>
+        <rule id="207162e0-b6d9-4e19-b513-f9b5ad6de0db" name="Ailes Ténébreuses" hidden="false">
+          <description>Vol ; accessible à l’Archidémon et aux Seigneurs Démons.
+Source : Armées V1.03, p. 20–21</description>
+        </rule>
+      </rules>
+    </selectionEntry>
+    <selectionEntry id="439bfb40-dc6b-439d-881c-32582a38f731" name="Amélioration Sorcier" hidden="false" collective="false" type="upgrade" import="true">
+      <costs>
+        <cost name="pts" typeId="39ebea5a-f276-488c-bd59-ab4deb322383" value="25"/>
+      </costs>
+      <modifiers>
+        <modifier type="set" field="sortIndex" value="3"/>
+      </modifiers>
+      <rules>
+        <rule id="692ca171-217c-49ef-8ab7-764fef01c5a4" name="Archi Démon — pouvoir de Sorcier" hidden="false">
+          <description>Permet à l’Archidémon de lancer les sorts et d’accéder aux objets magiques de sorcier. Il reste Général, rayon de commandement 100 cm.
+Source : Armées V1.03, p. 20–21</description>
+        </rule>
+        <rule id="c1b335f7-6034-48f2-a302-16638f987b83" name="Invoquer les Démons" hidden="false">
+          <description>4+ ; 60 cm, sans ligne de vue. Une unité démoniaque ayant perdu 1 ou 2 socles sur 3 récupère un socle en formation, éventuellement au contact ; compte comme ayant chargé si l’unité a chargé. Impossible sans emplacement valide.
+Source : Armées V1.03, p. 20–21</description>
+        </rule>
+        <rule id="f63d3430-6ee0-4b76-bee5-5fd3599477d1" name="Rage Démoniaque" hidden="false">
+          <description>5+ ; 30 cm. Toutes les unités amies à portée gagnent +1 attaque par unité jusqu’à la fin de la prochaine phase de combat ; socle choisi à chaque round.
+Source : Armées V1.03, p. 20–21</description>
+        </rule>
+        <rule id="7e8f800c-841d-46bd-bcf5-cdf6b92d5b2d" name="Rafale Magique" hidden="false">
+          <description>5+ ; 30 cm, ligne de vue, ennemi hors combat : 3 attaques de tir ignorant l’armure, repoussement normal.
+Source : Armées V1.03, p. 20–21</description>
+        </rule>
+        <rule id="91a49751-7c0d-4f24-941f-a24738832dd2" name="Frénésie Chaotique" hidden="false">
+          <description>6+ ; 30 cm, sans ligne de vue, unité amie au combat. Relance des attaques ratées jusqu’à la fin de la prochaine phase de combat ; pas de relance d’une relance, ni d’effet sur les personnages.
+Source : Armées V1.03, p. 20–21</description>
+        </rule>
+      </rules>
+    </selectionEntry>
+  </sharedSelectionEntries>
+</catalogue>
